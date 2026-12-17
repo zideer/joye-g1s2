@@ -13,7 +13,7 @@ const hero = () => `
   <section class="hero">
     <div class="hero__text">
       <p class="eyebrow"><span class="eyebrow__line"></span>青禾小学 · 一年级（3）班</p>
-      <h1 class="hero__title">换到靠窗的第三排，<br /><span class="hero__name">指尖上练出一点点春天。</span></h1>
+      <h1 class="hero__title">靠窗的，<br /><span class="hero__name">第三排。</span></h1>
       <p class="hero__subtitle">换了一个座位，多了一个朋友。这是我在一年级下学期写下的 ${site.storyCount} 个小故事。</p>
       <div class="hero__actions">
         <a class="button button--primary" href="#/stories/1">${icon('book')} 打开我的成长日记</a>
