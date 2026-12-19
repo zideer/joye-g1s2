@@ -92,7 +92,7 @@ export const charactersPage = {
           <div class="section-heading">
             <p class="eyebrow"><span class="eyebrow__line"></span>故事里的大人</p>
             <h2 id="grownups-title">他们也在慢慢学着当大人</h2>
-            <p>大人不是答案机器。爸爸会写错程序，妈妈会算错题，老师也会认真听一个七岁小孩的答案。</p>
+            <p>大人不是答案机器。爸爸会写错程序，妈妈会算错题，老师也会认真听一个六岁小孩的答案。</p>
           </div>
           <div class="grownups-grid">
             ${grownups

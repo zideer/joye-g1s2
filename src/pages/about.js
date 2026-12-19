@@ -94,7 +94,7 @@ export const aboutPage = {
           <div class="about-hero__text">
             <p class="eyebrow"><span class="eyebrow__line"></span>关于这个系列</p>
             <h1>一个普通女孩，<br />不普通的成长。</h1>
-            <p class="about-hero__lead">《佳宜时光》是一套原创中文儿童校园成长故事。这一册记录七岁女孩于佳宜在一年级下学期的 ${site.storyCount} 篇日记：换了一次座位，多了一个朋友，也第一次为了三级考试每天练琴。</p>
+            <p class="about-hero__lead">《佳宜时光》是一套原创中文儿童校园成长故事。这一册记录六岁女孩于佳宜在一年级下学期的 ${site.storyCount} 篇日记：换了一次座位，多了一个朋友，也第一次为了三级考试每天练琴。</p>
             <div class="about-hero__meta">
               <span>${icon('book')} ${site.semesterCode} · ${site.storyCount} 篇</span>
               <span>${icon('user')} 6—8 岁 · 亲子共读 / 独立阅读</span>

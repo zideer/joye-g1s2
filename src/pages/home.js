@@ -42,7 +42,7 @@ const hero = () => `
       <div class="hero__quote">
         ${icon('quote')}
         <p>“我想把每天发生的事都记下来。哪怕字写得歪歪扭扭。”</p>
-        <span>—— 于佳宜，7 岁</span>
+        <span>—— 于佳宜，6 岁</span>
       </div>
     </div>
   </section>

@@ -11,7 +11,7 @@ export default {
     src: 'images/stories/13.webp',
     alt: '小区楼下的石凳上，许清和教佳宜折纸，摊开的纸上放着两只纸蝴蝶和几片失败的纸',
     description:
-      '傍晚的小区楼下：石凳当桌子，上面摊着正方形的白纸和蓝色、黄色的折纸，两只折好的蝴蝶立在纸上，还有几片揉皱的失败品。两个七岁女孩并排坐着，一个在示范，一个在学。',
+      '傍晚的小区楼下：石凳当桌子，上面摊着正方形的白纸和蓝色、黄色的折纸，两只折好的蝴蝶立在纸上，还有几片揉皱的失败品。两个六七岁女孩并排坐着，一个在示范，一个在学。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, early evening in a Chinese residential courtyard. Two seven-year-old girls sit side by side on a stone bench with square papers spread out; two finished paper butterflies stand on the bench beside crumpled failed ones. One girl has short ear-length hair with a blue check hairpin, the other has shoulder-length hair with a star hairpin. Warm sunset light. No text. 4:3."
   },
